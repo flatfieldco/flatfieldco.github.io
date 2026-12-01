@@ -1,98 +1,125 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:exeunt="https://flatfield.co/exeunt/appcast">
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:exeunt="https://flatfield.co/exeunt/appcast">
   <channel>
     <title>Exeunt</title>
-    <link>https://flatfield.co/exeunt/</link>
-    <description>Exeunt updates</description>
     <item>
-      <title>Exeunt 0.4.0 beta</title>
-      <pubDate>Thu, 26 Nov 2026 14:12:59 GMT</pubDate>
-      <sparkle:version>2597</sparkle:version>
-      <sparkle:shortVersionString>0.4.0 beta</sparkle:shortVersionString>
-      <sparkle:os>linux</sparkle:os>
-      <exeunt:arch>arm64</exeunt:arch>
-      <sparkle:channel>beta</sparkle:channel>
-      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif;margin:10px 12px}h3{font-size:13px;font-weight:600;margin:14px 0 4px}p{margin:0 0 8px}ul{margin:0 0 8px;padding-left:1.2em}li{margin:2px 0}</style>
-<p>This is the first Exeunt beta that works with Exeunt Director.</p>
-<h3>What’s new</h3>
-<ul><li><strong>Exeunt Director.</strong> Exeunt Director is a new, free app for the Mac and Windows. It manages a group of computers that run Exeunt, and lets you apply a settings change to all of them at once. To let it change this computer, open the Director page and turn on “Let Exeunt Director change this computer’s settings”. Download it from Exeunt’s releases page on GitHub, where it’s listed as “Exeunt Director 0.1.0”. After that, Exeunt Director updates itself. (CO-02x)</li>
-<li><strong>Exeunt Director can shut down its own computer.</strong> When you shut down this computer from Exeunt Director, it goes last, after the other computers have answered, and you have 10 seconds to choose “Keep This Computer On”. The computer that runs Exeunt Director needs this version of Exeunt or later. (CO-02aa)</li>
-<li><strong>Buttons and menu items in title case.</strong> Buttons and menu items now start every main word with a capital, as in other Mac and Windows apps. (UI-55)</li>
-<li><strong>The usual Open window.</strong> On Windows, Open File on the Licence page now opens the same window as your other apps, with Downloads and your recent folders to hand. (UI-53)</li>
-<li><strong>Exeunt’s own installer on Windows.</strong> When you install or remove Exeunt on Windows, the setup windows now carry Exeunt’s colours and icon. (UI-46)</li></ul>
-<h3>Good to know</h3>
-<p><strong>Windows Firewall.</strong> The installer lets Exeunt Director through Windows Firewall, on the local network only, and uninstalling Exeunt removes that again. While “Let Exeunt Director change this computer’s settings” is off, no Exeunt Director can change anything here. For up to 30 days after you turn it off, the Exeunt Director this computer was paired with can still reach it, but only to see that it’s off. (CO-02c2)</p>
-<p>Help and questions: support@flatfield.co</p>
-]]></description>
-      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/v0.4.0/exeunt_0.4.0_arm64.deb" sparkle:os="linux" sparkle:edSignature="kZPi/sPBBJuGPDGdzZq+LyhWKZodEKeyEvrNWMnANrr6iEzDifdaw6DtnF+hdF3QSwU9lsUEj6AJUFAL5EAYCw==" length="3256984" type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Exeunt 0.4.0 beta</title>
-      <pubDate>Thu, 26 Nov 2026 14:12:58 GMT</pubDate>
-      <sparkle:version>2597</sparkle:version>
-      <sparkle:shortVersionString>0.4.0 beta</sparkle:shortVersionString>
-      <sparkle:os>linux</sparkle:os>
-      <exeunt:arch>amd64</exeunt:arch>
-      <sparkle:channel>beta</sparkle:channel>
-      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif;margin:10px 12px}h3{font-size:13px;font-weight:600;margin:14px 0 4px}p{margin:0 0 8px}ul{margin:0 0 8px;padding-left:1.2em}li{margin:2px 0}</style>
-<p>This is the first Exeunt beta that works with Exeunt Director.</p>
-<h3>What’s new</h3>
-<ul><li><strong>Exeunt Director.</strong> Exeunt Director is a new, free app for the Mac and Windows. It manages a group of computers that run Exeunt, and lets you apply a settings change to all of them at once. To let it change this computer, open the Director page and turn on “Let Exeunt Director change this computer’s settings”. Download it from Exeunt’s releases page on GitHub, where it’s listed as “Exeunt Director 0.1.0”. After that, Exeunt Director updates itself. (CO-02x)</li>
-<li><strong>Exeunt Director can shut down its own computer.</strong> When you shut down this computer from Exeunt Director, it goes last, after the other computers have answered, and you have 10 seconds to choose “Keep This Computer On”. The computer that runs Exeunt Director needs this version of Exeunt or later. (CO-02aa)</li>
-<li><strong>Buttons and menu items in title case.</strong> Buttons and menu items now start every main word with a capital, as in other Mac and Windows apps. (UI-55)</li>
-<li><strong>The usual Open window.</strong> On Windows, Open File on the Licence page now opens the same window as your other apps, with Downloads and your recent folders to hand. (UI-53)</li>
-<li><strong>Exeunt’s own installer on Windows.</strong> When you install or remove Exeunt on Windows, the setup windows now carry Exeunt’s colours and icon. (UI-46)</li></ul>
-<h3>Good to know</h3>
-<p><strong>Windows Firewall.</strong> The installer lets Exeunt Director through Windows Firewall, on the local network only, and uninstalling Exeunt removes that again. While “Let Exeunt Director change this computer’s settings” is off, no Exeunt Director can change anything here. For up to 30 days after you turn it off, the Exeunt Director this computer was paired with can still reach it, but only to see that it’s off. (CO-02c2)</p>
-<p>Help and questions: support@flatfield.co</p>
-]]></description>
-      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/v0.4.0/exeunt_0.4.0_amd64.deb" sparkle:os="linux" sparkle:edSignature="xWRwB+QiKmCXZDbUqdTSZWktBgOUgF77md0IZrVFR/gjzgZdCkF6f4mzgS5CehQy6gNVwZXY7TSv/zD0dNAxAQ==" length="3830056" type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Exeunt 0.4.0 beta</title>
-      <pubDate>Thu, 26 Nov 2026 14:12:58 GMT</pubDate>
-      <sparkle:version>2597</sparkle:version>
-      <sparkle:shortVersionString>0.4.0 beta</sparkle:shortVersionString>
-      <sparkle:os>macos</sparkle:os>
-      <sparkle:channel>beta</sparkle:channel>
-      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif;margin:10px 12px}h3{font-size:13px;font-weight:600;margin:14px 0 4px}p{margin:0 0 8px}ul{margin:0 0 8px;padding-left:1.2em}li{margin:2px 0}</style>
-<p>This is the first Exeunt beta that works with Exeunt Director.</p>
-<h3>What’s new</h3>
-<ul><li><strong>Exeunt Director.</strong> Exeunt Director is a new, free app for the Mac and Windows. It manages a group of computers that run Exeunt, and lets you apply a settings change to all of them at once. To let it change this computer, open the Director page and turn on “Let Exeunt Director change this computer’s settings”. Download it from Exeunt’s releases page on GitHub, where it’s listed as “Exeunt Director 0.1.0”. After that, Exeunt Director updates itself. (CO-02x)</li>
-<li><strong>Exeunt Director can shut down its own computer.</strong> When you shut down this computer from Exeunt Director, it goes last, after the other computers have answered, and you have 10 seconds to choose “Keep This Computer On”. The computer that runs Exeunt Director needs this version of Exeunt or later. (CO-02aa)</li>
-<li><strong>Buttons and menu items in title case.</strong> Buttons and menu items now start every main word with a capital, as in other Mac and Windows apps. (UI-55)</li>
-<li><strong>The usual Open window.</strong> On Windows, Open File on the Licence page now opens the same window as your other apps, with Downloads and your recent folders to hand. (UI-53)</li>
-<li><strong>Exeunt’s own installer on Windows.</strong> When you install or remove Exeunt on Windows, the setup windows now carry Exeunt’s colours and icon. (UI-46)</li></ul>
-<h3>Good to know</h3>
-<p><strong>Windows Firewall.</strong> The installer lets Exeunt Director through Windows Firewall, on the local network only, and uninstalling Exeunt removes that again. While “Let Exeunt Director change this computer’s settings” is off, no Exeunt Director can change anything here. For up to 30 days after you turn it off, the Exeunt Director this computer was paired with can still reach it, but only to see that it’s off. (CO-02c2)</p>
-<p>Help and questions: support@flatfield.co</p>
-]]></description>
-      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/v0.4.0/Exeunt-0.4.0.dmg" sparkle:os="macos" sparkle:edSignature="GavMFKuSyzhNl4WKO+4wfCMC0cGyF3htlpC9k1o9pmhdNVXEkEa1AhgCHntAoGkxjnz9ZObXA89Cni/ZwFLmBA==" length="20090559" type="application/x-apple-diskimage"/>
-    </item>
-    <item>
-      <title>Exeunt 0.3.5 beta</title>
-      <pubDate>Tue, 17 Nov 2026 13:34:51 GMT</pubDate>
-      <sparkle:version>1782</sparkle:version>
-      <sparkle:shortVersionString>0.3.5 beta</sparkle:shortVersionString>
+      <title>Exeunt 0.4.1 beta</title>
+      <pubDate>Tue, 01 Dec 2026 20:43:56 GMT</pubDate>
+      <sparkle:version>2890</sparkle:version>
+      <sparkle:shortVersionString>0.4.1 beta</sparkle:shortVersionString>
       <sparkle:os>windows</sparkle:os>
       <exeunt:arch>amd64</exeunt:arch>
       <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif;margin:10px 12px}h3{font-size:13px;font-weight:600;margin:14px 0 4px}p{margin:0 0 8px}ul{margin:0 0 8px;padding-left:1.2em}li{margin:2px 0}</style>
-<p>An update for testers that makes Eos shutdown steadier on show networks.</p>
+<p>One line: who it’s for and what it brings.</p>
 <h3>What’s new</h3>
-<ul><li><strong>Wake from Eos.</strong> On Windows, an Eos Primary’s Multiconsole Power On can now wake this computer. Turn on Wake with Multiconsole Power On, then try it once before a show. (E-09)</li>
-<li><strong>Runs alongside ETCnomad on Windows.</strong> Exeunt and Nomad can now share the same computer, and if another app is using the Eos port, Exeunt tells you this computer won’t shut down with Eos. (E-12)</li>
-<li><strong>Back after a network blip.</strong> Exeunt reconnects to the Eos Primary by itself after a short drop. (E-11)</li>
-<li><strong>Smart App Control.</strong> On Windows, Exeunt now warns you if Smart App Control could stop it. (UI-47)</li>
-<li><strong>Easier to spot.</strong> On a Mac, the menu bar icon now has a little of the logo’s glow, and on Windows the tray shows Exeunt’s own icon. (UI-50, UI-49)</li>
-<li><strong>Open Exeunt.</strong> The menu on Exeunt’s icon now has Open Exeunt, which brings the window back on the page you last had open. On Windows, the menu follows your light or dark mode, and switching modes no longer closes Exeunt. (UI-44, UI-45)</li>
-<li><strong>Clearer messages.</strong> The Eos line at the foot of the window is shorter, and if you open the wrong file on the Licence page, Exeunt tells you which file it needs. (UI-48, UI-52)</li>
-<li><strong>Beta updates.</strong> To try new versions before they’re released, turn on Get Beta Updates in the Exeunt menu. Turn it off again to get only regular releases. (R-38)</li></ul>
+<ul><li><strong>Clearer messages.</strong> What you read about your licence, the trial, Exeunt Director and the <code>exeuntd</code> command is now plainer, as are the Windows Eos page, uninstall steps and installer errors. (WR-01)</li>
+<li><strong>Exeunt Director warnings.</strong> The Director page and <code>exeuntd triggers</code> now tell you when another app is using Exeunt Director’s port, or when its settings or this computer’s key couldn’t be read. (CO-02ak)</li>
+<li><strong>Straight quotes.</strong> What you copy or search from <code>exeuntd</code> and its log now has straight apostrophes and quotes. (C-03)</li>
+<li><strong>Easier to read.</strong> On Windows, greyed-out buttons, checkboxes and hints are easier to read. (UI-56)</li>
+<li><strong>Unpairing on one computer.</strong> When you unpair an Exeunt Director that’s on the same computer, the question now says it’s on this computer. (UI-58)</li>
+<li><strong>The tray icon no longer disappears.</strong> On Windows, it could vanish on its own before you’d opened the Exeunt window, even though Exeunt was still running. (UI-59)</li>
+<li><strong>Program files show their version.</strong> On Windows, a program file’s Properties now show which version of Exeunt you have, on the Details tab. (UI-59)</li>
+<li><strong>Clearer Windows installer.</strong> The first and last pages of the Windows installer are now worded more plainly. (CO-03b)</li>
+<li><strong>Tidier Windows installer.</strong> If the installer asks you to quit Exeunt, a “Skipped” line no longer shows behind the message. (UI-57)</li>
+<li><strong>Clearer when an install stops.</strong> If you cancel the Windows installer, or it fails, it now says plainly that Exeunt wasn’t updated or installed. (UI-61)</li><li><strong>Install or update.</strong> The first page of the Windows installer now says whether you’re installing Exeunt or updating it. (UI-61)</li>
+<li><strong>New Exeunt Director icon.</strong> Exeunt Director has a new icon. (UI-64)</li>
+<li><strong>The full name.</strong> Buttons, messages and the key list now say “Exeunt Director” in full. (UI-66)</li>
+<li><strong>Shutting down with Eos needs your free trial or a licence.</strong> Until one’s active, Exeunt won’t shut down when Eos does, and the Eos page tells you what’s needed, with a link to the Licence page. (L-24)</li></ul>
 <h3>Good to know</h3>
-<p>The Eos port is 5568. Running another Eos app beside Exeunt on a Mac isn’t supported yet.</p>
+<p>Only what a tester must act on or should know.</p>
 <p>Help and questions: support@flatfield.co</p>
 ]]></description>
-      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/v0.3.5/Exeunt-Setup-0.3.5.exe" sparkle:os="windows" sparkle:edSignature="AJcLDCXMqtDUVRpZ/o96Z4ji67woHVUJREkJbTmfgCileXCtWeFs6C4PmDZow62WOw2dBXP6SE5Yv7vLe7p7BA==" length="17597805" type="application/octet-stream"/>
+      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/v0.4.1/Exeunt-Setup-0.4.1.exe" sparkle:os="windows" sparkle:edSignature="potP7jIqx5s4DyPqhZJdHNoYoIb9Kh4bTc2pu+zAuxyP/KPVI6cQ3iU7msvPw7xcuR+mJ5Fl3BUEgQTc5OHbDQ==" length="18001232" type="application/octet-stream"/>
+    </item>
+    <item>
+      <title>Exeunt 0.4.1 beta</title>
+      <pubDate>Tue, 01 Dec 2026 20:43:49 GMT</pubDate>
+      <sparkle:version>2890</sparkle:version>
+      <sparkle:shortVersionString>0.4.1 beta</sparkle:shortVersionString>
+      <sparkle:os>linux</sparkle:os>
+      <exeunt:arch>arm64</exeunt:arch>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif;margin:10px 12px}h3{font-size:13px;font-weight:600;margin:14px 0 4px}p{margin:0 0 8px}ul{margin:0 0 8px;padding-left:1.2em}li{margin:2px 0}</style>
+<p>One line: who it’s for and what it brings.</p>
+<h3>What’s new</h3>
+<ul><li><strong>Clearer messages.</strong> What you read about your licence, the trial, Exeunt Director and the <code>exeuntd</code> command is now plainer, as are the Windows Eos page, uninstall steps and installer errors. (WR-01)</li>
+<li><strong>Exeunt Director warnings.</strong> The Director page and <code>exeuntd triggers</code> now tell you when another app is using Exeunt Director’s port, or when its settings or this computer’s key couldn’t be read. (CO-02ak)</li>
+<li><strong>Straight quotes.</strong> What you copy or search from <code>exeuntd</code> and its log now has straight apostrophes and quotes. (C-03)</li>
+<li><strong>Easier to read.</strong> On Windows, greyed-out buttons, checkboxes and hints are easier to read. (UI-56)</li>
+<li><strong>Unpairing on one computer.</strong> When you unpair an Exeunt Director that’s on the same computer, the question now says it’s on this computer. (UI-58)</li>
+<li><strong>The tray icon no longer disappears.</strong> On Windows, it could vanish on its own before you’d opened the Exeunt window, even though Exeunt was still running. (UI-59)</li>
+<li><strong>Program files show their version.</strong> On Windows, a program file’s Properties now show which version of Exeunt you have, on the Details tab. (UI-59)</li>
+<li><strong>Clearer Windows installer.</strong> The first and last pages of the Windows installer are now worded more plainly. (CO-03b)</li>
+<li><strong>Tidier Windows installer.</strong> If the installer asks you to quit Exeunt, a “Skipped” line no longer shows behind the message. (UI-57)</li>
+<li><strong>Clearer when an install stops.</strong> If you cancel the Windows installer, or it fails, it now says plainly that Exeunt wasn’t updated or installed. (UI-61)</li><li><strong>Install or update.</strong> The first page of the Windows installer now says whether you’re installing Exeunt or updating it. (UI-61)</li>
+<li><strong>New Exeunt Director icon.</strong> Exeunt Director has a new icon. (UI-64)</li>
+<li><strong>The full name.</strong> Buttons, messages and the key list now say “Exeunt Director” in full. (UI-66)</li>
+<li><strong>Shutting down with Eos needs your free trial or a licence.</strong> Until one’s active, Exeunt won’t shut down when Eos does, and the Eos page tells you what’s needed, with a link to the Licence page. (L-24)</li></ul>
+<h3>Good to know</h3>
+<p>Only what a tester must act on or should know.</p>
+<p>Help and questions: support@flatfield.co</p>
+]]></description>
+      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/v0.4.1/exeunt_0.4.1_arm64.deb" sparkle:os="linux" sparkle:edSignature="39QmCcjflzrRdgcAMsgSraEYLP5POBLwld02ZsZNAEE3VuatL/rhv75/21Mv1LrvzlvtaHUYJW8rlNTFLAkVBg==" length="3261400" type="application/octet-stream"/>
+    </item>
+    <item>
+      <title>Exeunt 0.4.1 beta</title>
+      <pubDate>Tue, 01 Dec 2026 20:43:49 GMT</pubDate>
+      <sparkle:version>2890</sparkle:version>
+      <sparkle:shortVersionString>0.4.1 beta</sparkle:shortVersionString>
+      <sparkle:os>linux</sparkle:os>
+      <exeunt:arch>amd64</exeunt:arch>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif;margin:10px 12px}h3{font-size:13px;font-weight:600;margin:14px 0 4px}p{margin:0 0 8px}ul{margin:0 0 8px;padding-left:1.2em}li{margin:2px 0}</style>
+<p>One line: who it’s for and what it brings.</p>
+<h3>What’s new</h3>
+<ul><li><strong>Clearer messages.</strong> What you read about your licence, the trial, Exeunt Director and the <code>exeuntd</code> command is now plainer, as are the Windows Eos page, uninstall steps and installer errors. (WR-01)</li>
+<li><strong>Exeunt Director warnings.</strong> The Director page and <code>exeuntd triggers</code> now tell you when another app is using Exeunt Director’s port, or when its settings or this computer’s key couldn’t be read. (CO-02ak)</li>
+<li><strong>Straight quotes.</strong> What you copy or search from <code>exeuntd</code> and its log now has straight apostrophes and quotes. (C-03)</li>
+<li><strong>Easier to read.</strong> On Windows, greyed-out buttons, checkboxes and hints are easier to read. (UI-56)</li>
+<li><strong>Unpairing on one computer.</strong> When you unpair an Exeunt Director that’s on the same computer, the question now says it’s on this computer. (UI-58)</li>
+<li><strong>The tray icon no longer disappears.</strong> On Windows, it could vanish on its own before you’d opened the Exeunt window, even though Exeunt was still running. (UI-59)</li>
+<li><strong>Program files show their version.</strong> On Windows, a program file’s Properties now show which version of Exeunt you have, on the Details tab. (UI-59)</li>
+<li><strong>Clearer Windows installer.</strong> The first and last pages of the Windows installer are now worded more plainly. (CO-03b)</li>
+<li><strong>Tidier Windows installer.</strong> If the installer asks you to quit Exeunt, a “Skipped” line no longer shows behind the message. (UI-57)</li>
+<li><strong>Clearer when an install stops.</strong> If you cancel the Windows installer, or it fails, it now says plainly that Exeunt wasn’t updated or installed. (UI-61)</li><li><strong>Install or update.</strong> The first page of the Windows installer now says whether you’re installing Exeunt or updating it. (UI-61)</li>
+<li><strong>New Exeunt Director icon.</strong> Exeunt Director has a new icon. (UI-64)</li>
+<li><strong>The full name.</strong> Buttons, messages and the key list now say “Exeunt Director” in full. (UI-66)</li>
+<li><strong>Shutting down with Eos needs your free trial or a licence.</strong> Until one’s active, Exeunt won’t shut down when Eos does, and the Eos page tells you what’s needed, with a link to the Licence page. (L-24)</li></ul>
+<h3>Good to know</h3>
+<p>Only what a tester must act on or should know.</p>
+<p>Help and questions: support@flatfield.co</p>
+]]></description>
+      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/v0.4.1/exeunt_0.4.1_amd64.deb" sparkle:os="linux" sparkle:edSignature="C8UJ6FkD5PkxDm5Wx77lVt9AlS05Gkm+lbmbKtHKqiqG/TG8dYkNdU5VWBkA4Isol6LCbt/67PpAgDYNp2WeDA==" length="3834960" type="application/octet-stream"/>
+    </item>
+    <item>
+      <title>Exeunt 0.4.1 beta</title>
+      <pubDate>Tue, 01 Dec 2026 20:43:48 GMT</pubDate>
+      <sparkle:version>2890</sparkle:version>
+      <sparkle:shortVersionString>0.4.1 beta</sparkle:shortVersionString>
+      <sparkle:os>macos</sparkle:os>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif;margin:10px 12px}h3{font-size:13px;font-weight:600;margin:14px 0 4px}p{margin:0 0 8px}ul{margin:0 0 8px;padding-left:1.2em}li{margin:2px 0}</style>
+<p>One line: who it’s for and what it brings.</p>
+<h3>What’s new</h3>
+<ul><li><strong>Clearer messages.</strong> What you read about your licence, the trial, Exeunt Director and the <code>exeuntd</code> command is now plainer, as are the Windows Eos page, uninstall steps and installer errors. (WR-01)</li>
+<li><strong>Exeunt Director warnings.</strong> The Director page and <code>exeuntd triggers</code> now tell you when another app is using Exeunt Director’s port, or when its settings or this computer’s key couldn’t be read. (CO-02ak)</li>
+<li><strong>Straight quotes.</strong> What you copy or search from <code>exeuntd</code> and its log now has straight apostrophes and quotes. (C-03)</li>
+<li><strong>Easier to read.</strong> On Windows, greyed-out buttons, checkboxes and hints are easier to read. (UI-56)</li>
+<li><strong>Unpairing on one computer.</strong> When you unpair an Exeunt Director that’s on the same computer, the question now says it’s on this computer. (UI-58)</li>
+<li><strong>The tray icon no longer disappears.</strong> On Windows, it could vanish on its own before you’d opened the Exeunt window, even though Exeunt was still running. (UI-59)</li>
+<li><strong>Program files show their version.</strong> On Windows, a program file’s Properties now show which version of Exeunt you have, on the Details tab. (UI-59)</li>
+<li><strong>Clearer Windows installer.</strong> The first and last pages of the Windows installer are now worded more plainly. (CO-03b)</li>
+<li><strong>Tidier Windows installer.</strong> If the installer asks you to quit Exeunt, a “Skipped” line no longer shows behind the message. (UI-57)</li>
+<li><strong>Clearer when an install stops.</strong> If you cancel the Windows installer, or it fails, it now says plainly that Exeunt wasn’t updated or installed. (UI-61)</li><li><strong>Install or update.</strong> The first page of the Windows installer now says whether you’re installing Exeunt or updating it. (UI-61)</li>
+<li><strong>New Exeunt Director icon.</strong> Exeunt Director has a new icon. (UI-64)</li>
+<li><strong>The full name.</strong> Buttons, messages and the key list now say “Exeunt Director” in full. (UI-66)</li>
+<li><strong>Shutting down with Eos needs your free trial or a licence.</strong> Until one’s active, Exeunt won’t shut down when Eos does, and the Eos page tells you what’s needed, with a link to the Licence page. (L-24)</li></ul>
+<h3>Good to know</h3>
+<p>Only what a tester must act on or should know.</p>
+<p>Help and questions: support@flatfield.co</p>
+]]></description>
+      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/v0.4.1/Exeunt-0.4.1.dmg" sparkle:os="macos" sparkle:edSignature="Puavux7vOYJeaHZzVjEc4uSGxoh0v7uOS3Og8gbUh07q+zur7Wcda6KfJAhn8uFB2tWUsYJmlxZU+67Asx1nAg==" length="20132276" type="application/x-apple-diskimage"/>
     </item>
   </channel>
 </rss>
