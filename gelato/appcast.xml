@@ -3,6 +3,86 @@
   <channel>
     <title>Gelato</title>
     <item>
+      <title>Gelato 0.8.0</title>
+      <pubDate>Wed, 02 Dec 2026 19:14:52 GMT</pubDate>
+      <sparkle:version>5695</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <gelatoBuildDate>2026-12-02</gelatoBuildDate>
+      <description><![CDATA[<h2>Gelato 0.8.0</h2>
+<p></p>
+<h3>What’s new</h3>
+<ul>
+  <li><strong>Build shows every beam and preset value it writes.</strong> You can type a missing value right in Build’s table, and Build plans again with it. (UI-141)</li>
+  <li><strong>Beam palette sections take steps of your own.</strong> In Auto Palettes ▸ Beam you can add steps to a section, Diff at 0, 25, 50 and 75 for instance, and change each step's value. A build updates the palettes of steps you edit. (B-66)</li>
+  <li><strong>Shutter shapes are easier to read.</strong> In Auto Palettes ▸ Beam you see each shape’s thrusts and angles by blade letter, A to D. (UI-151)</li>
+  <li><strong>A new icon.</strong> Gelato’s icon is now five coloured gels fanned out, mixing where they overlap, and it follows the Mac’s dark, clear and tinted icon styles. (UI-149)</li>
+  <li><strong>Presets and Intensity are two lists, and you change them on the page.</strong> Choose a preset to turn Write in builds on or off, set its Starting Pan and Tilt, or choose the shows [Shutdown] learns from; in [Shutdown], right-click a light and choose Override… to set its own levels. (UI-140)</li>
+  <li><strong>Your [Shutdown] levels win over a show’s.</strong> If you typed levels for a light that a show you learn from also has, yours now win; Use the Rule goes back to the show’s. (UI-140)</li>
+  <li><strong>Choose your own CMY and CTO steps.</strong> In Auto Palettes ▸ Colour ▸ All Rules you can change the steps, up to nine from 0 to 100 %, and a build adds the new ones and leaves the console’s palettes for steps you remove. (B-68)</li>
+  <li><strong>Lights’ values line up.</strong> In Auto Palettes ▸ Beam and on [Shutdown], each light’s value ends at the same place and its source starts at the same place, however long a show’s name is. (UI-148)</li>
+  <li><strong>Edit beam palettes on the Beam page.</strong> In Auto Palettes ▸ Beam you can change a palette's number and label, leave it out of builds with Write in builds, and set the section headers under All Rules. A renamed step keeps its levels and overrides. (UI-138)</li>
+  <li><strong>Colour is two lists, and the colour wheels have a page of their own.</strong> Auto Palettes ▸ Colour shows which lights get each CMY and CTO step, and Auto Palettes ▸ Wheels is where you set where the wheels start and rename the slots of each wheel, listed as Colour Wheel 1 or Gobo Wheel 1 with its lights underneath. (UI-139, UI-147)</li>
+  <li><strong>Beam is two lists: the rules, and what you select.</strong> Choose a step on the left to see every light’s value for it, the lights with no value first, or switch to Lights to see one light’s value for every step. (UI-137)</li>
+  <li><strong>Colour wheels with the same slots are one wheel.</strong> Lights whose colour wheels have the same slots in the same order show as one wheel in Auto Palettes ▸ Colour, slot names you give the wheel apply to all of them, and a build writes one block of palettes they share. Right-click the wheel to give a light its own wheel again. (B-64)</li>
+  <li><strong>An override for one light always wins.</strong> In Auto Palettes ▸ Beam, right-click any step of a light and choose Override… to set its own levels, or a Zoom step’s share of the range. It wins over the rule and over a show’s value, and Use the Rule takes it away. Values you typed before that a build never used are cleared when the library updates, so nothing you build changes. (B-67)</li>
+  <li><strong>Single colours have one name everywhere, and you can edit them from Auto Palettes ▸ Colour.</strong> You can open Edit Single Colours from Auto Palettes ▸ Colour, and Import lists a show’s single colours under that name. (B-52)</li>
+  <li><strong>Buttons in Title Case.</strong> You’ll find every button, menu item and pop-up choice in Title Case now, such as Select Lights from One Manufacturer and Same Type As, and Help names each one as it reads. (UI-144)</li>
+  <li><strong>Console Changes opens faster with a long list.</strong> You select changes and keep or ignore them from the toolbar or a right-click, which can also copy their levels. (P-28)</li>
+  <li><strong>Add a licence with a console connected.</strong> You can add a licence while a console is connected, and it turns on at once. If it would switch something off, it waits until the console disconnects, and so does removing a licence. (B-53)</li>
+  <li><strong>A pan range is a mode.</strong> When a light comes as Pan 540 and Pan 630 types, such as the SolaFrame 1000 High CRI, you’re offered them as one type. (B-61)</li>
+  <li><strong>A family keeps to one colour engine.</strong> You can only add lights with a family’s colour engine to it, and a family that mixes engines tells you which lights to remove. (B-62)</li>
+  <li><strong>New families come named.</strong> When you tick lights for a new family, its name starts as the words they share, such as “Domino”, and you can change it. (B-56)</li>
+  <li><strong>Select Console Changes by palette or light.</strong> You can right-click a change to select every change to its palette or on its light, then keep or ignore them together. (B-59)</li>
+  <li><strong>Keep or ignore console changes from a Stream Deck.</strong> You can keep or ignore a palette’s console changes from Companion, and undo them in the window. (B-55)</li>
+  <li><strong>Fixture Families shows one line per light, so long lists open faster.</strong> Select lights to add them to a family together, or double-click a light to edit it. (P-27)</li>
+  <li><strong>Settings ▸ Licence and Gelato Pro link to their Help.</strong> Each has an ⓘ that opens Help’s Licences page. A show’s page has one for Importing a show, Console Changes for its own page, and the Designer Colours sheet for Colours by designer. (UI-134)</li>
+  <li><strong>Help and gelato.ing say how to get Gelato’s Companion module.</strong> You can load it from GitHub for the Stream Deck presets, or use Companion’s generic OSC module with the addresses listed, which now include Hold, held work, templates and Preview Live options. (W-14)</li>
+  <li><strong>No Atomic palettes unless you want them.</strong> A new library’s Beam palettes no longer have the Atomic section, which is for the Martin Atomic only, and one you edited stays as you left it. (B-57)</li>
+  <li><strong>Shutter shapes.</strong> Beam’s Shutters palettes are now [Big Square], [Small Square], [Letterbox] and [Doorway], made for every light with framing shutters, the way zoom palettes are. A light’s own levels from your shows, or ones you type in, still come first, and a light with none borrows its family’s. (B-45)</li>
+  <li><strong>A new look for gelato.ing.</strong> Every page is new, and you can read what each plan includes on Features and Pricing. There are also new pages for Fixture Families, Gels, Compatibility, Help and designers. (W-11)</li>
+  <li><strong>A licence works on 2 Macs.</strong> You add it online, and each Mac needs the internet at least once every 30 days to keep making changes. (B-46)</li>
+  <li><strong>See which Macs your licence is on.</strong> On any Mac with your licence, Settings ▸ Licence lists the Macs it’s on, and you can remove the other one, say a lost or sold laptop. (B-47)</li>
+  <li><strong>Show Kit is now called Auto Palettes.</strong> Its colour area is now Colour, and [Nice] is off in a new library, so tick it on in Edit Intensity Palettes if you want it. (B-44)</li>
+  <li><strong>Single colours are part of Gelato Pro’s Auto Palettes.</strong> Palettes such as [Red], [Lime] and [All] now come with Gelato Pro, in Auto Palettes ▸ Colour beside the CMY and CTO steps and the colour wheel palettes. (B-43)</li>
+  <li><strong>No ghosts for hazers unless you want them.</strong> Types without colour, such as hazers, smoke machines and fans, no longer get ghost channels. Tick the checkbox above Rig types, or turn it on in Library Settings, to make them. A light without colour on several parts, such as a house light, no longer gets gel references or shows as missing in Coverage. (B-28)</li>
+  <li><strong>A new demo rig.</strong> The demo library’s shows now use lights you’ll find on today’s rigs: the GLP X5 family, the Martin MAC Viper XIP, and Ayrton’s Rivale, Veloce and Stradale profiles. The three Ayrtons are one family in the demo, and in any library Gelato now offers GLP’s X5s as one family. (B-40)</li>
+  <li><strong>Specials are now Presets, and intensity palettes have their own page.</strong> In Auto Palettes you’ll find presets such as [Home] and [Shutdown] on Presets, and [Off] and [Nice] on Intensity, and Build ticks them separately. (B-39, UI-136)</li>
+  <li><strong>Match a light by hand at import.</strong> When Gelato doesn't spot that a type is a light you already have, you can pick that light yourself from the type's menu. (B-33)</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+  <li><strong>[Rig Check] tells you how to add a beam palette it leaves out.</strong> When another palette holds its number, you’re told to give it a free one in Auto Palettes ▸ Beam, and to add it to Preset 0.2 yourself if the preset is already there. (UI-151)</li>
+  <li><strong>A renamed Edge step still goes to the right lights.</strong> When you rename a step such as Sharp Iris, a build writes it only to the lights with what it sharpens, as it did before. (B-75)</li>
+  <li><strong>A build that stopped halfway can be finished after you quit.</strong> Reopen Gelato and Build lists the palette it was writing, for you to tick, and leaves your own palettes alone. (B-73)</li>
+  <li><strong>Builds no longer stop at a pixel bar.</strong> You can build a show with a multicell bar such as the Impression X4 Bar 20, and its gel palettes are written whole. (B-72)</li>
+  <li><strong>Console Changes leaves out single colours.</strong> A change you make on the console to a palette such as [Red] or a CTO flag is no longer offered to keep, so it can’t end up in your library as a mix. Any already waiting leave the list. (B-60)</li>
+  <li><strong>Typing Zoom alone on [Shutdown] is enough.</strong> In Presets, a Pan or Tilt you leave empty is 0, so Zoom 36 on its own stores Pan 0, Tilt 0, Zoom 36 without asking for the others. (B-58)</li>
+  <li><strong>Remote Control uses the new name for Auto Palettes.</strong> A command for Auto Palettes on a Mac without Gelato Pro is now refused with the code <code>no-auto-palettes</code> instead of <code>no-show-kit</code>, so update any Companion button that checks for the old code. (B-51)</li>
+  <li><strong>View only has one name now.</strong> Without a licence, Gelato says “Unlicensed · view only” everywhere. On a Stream Deck, a library whose settings need resetting now shows “Reset Settings”, so it no longer looks like view only. (B-48)</li>
+  <li><strong>Messages tell you what to do.</strong> With no console found, Settings ▸ Console says to turn on OSC or type its address, and a Remote Control feedback target that can’t be reached says to check Companion is running there. Pairing two lights’ cell types says to pair each one with a cell type of the other light, and Add This Mac Again or Try Again says “You can make changes again” when it lifts the lock. (UI-134)</li>
+  <li><strong>No more [Red Main] palettes on GLP X5s.</strong> The X5’s Red Main, Green Main and Blue Main colour its pixel-mask layer, so a build leaves them at home instead of making palettes for them or zeroing them in [Red] and the rest. (B-40)</li>
+  <li><strong>Lights like the Era 150 keep their colour temperature in every palette.</strong> Your colours keep the colour temperature your shows recorded. O/W, Highlight, Lowlight, single colours, CMY and CTO steps and gel references now set the one the light’s colours use, such as 6000 K on an Era 150, instead of leaving it at 1800 K. Compare marks a colour temperature only when a version moves it away from that. (B-42)</li>
+  <li><strong>Colour temperature is kept on every palette.</strong> Lights whose only colour is a colour temperature, such as a pixel bar’s master or a tunable-white soft light, now keep it on every palette you import, even where it matches O/W, so your builds write it too. (B-41)</li>
+  <li><strong>Ghosts patched on the console show up again after a new ghost range or show.</strong> After you change the show’s first ghost channel or load another show, ghosts patched or removed on the console now appear straight away, without planning again. (B-38)</li>
+  <li><strong>A light awaiting its address is no longer taken for a ghost.</strong> Build now asks you before using a channel tagged “Ghost Channel” outside the ghost range. (B-25)</li>
+  <li><strong>Help gets multicell modes right.</strong> Help on Fixture Families now says you’re offered a multicell light’s other modes as the same light, as for any light. (W-12)</li>
+  <li><strong>Help says what the demo library can’t show.</strong> Its page now says you can try everything except the console connection. (W-15)</li>
+  <li><strong>More modes are offered as the same type.</strong> A mode written after a colon, such as <em>COLORado PXL Bar 16 Single Control: Adv MC</em>, is offered as the same type as the light’s other modes, whatever the mode is called. (B-32)</li>
+  <li><strong>More edited copies are offered as the same type.</strong> A copy saved as a custom fixture, such as <em>TGS Rivale Profile</em>, is offered against the real light of any manufacturer, and against another mode of it when that’s the one in your library. (B-32)</li>
+  <li><strong>The show bar reads on one line.</strong> The save sits after the show’s name, <em>The Show Name · 01 Prep</em>, instead of under it, so the top of the window is less crowded. (UI-133)</li>
+  <li><strong>The plan stays on screen while it’s planned again.</strong> You can still see your plan and its steps while Gelato plans again after a change. (B-37)</li>
+  <li><strong>Chips and Flags sections are read as single colours.</strong> Colour palettes under a <em>Chips &gt;&gt;</em>, <em>Flags &gt;&gt;</em> or <em>Single Emitters &gt;&gt;</em> header, or under a light’s own header over its emitters, are the show’s single colours and flags, so Import no longer offers them as named colours such as Green and Blue. (B-34)</li>
+  <li><strong>No more “turn on Create Virtual HSB” after a build.</strong> The console doesn’t say whether the setting is on, so the build plan reminds you to check it before you build, and the finished build no longer asks you to turn it on and build again. (B-36)</li>
+  <li><strong>Cancelling held work asks first.</strong> When you cancel something held for the break, you’re asked before it’s dropped, so a stray click doesn’t lose it. (B-50)</li>
+  <li><strong>A finished build names the right menu.</strong> When you still need to say whether a type is a moving light, the build tells you to choose Moving Light or Not a Moving Light in Build. (B-50)</li>
+  <li><strong>The Build screen no longer flickers after a build.</strong> You can keep working while the console is read back, and nothing on the screen blinks. (B-35)</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/flatfieldco/gelato-releases/releases/download/v0.8.0/Gelato-0.8.0.dmg" sparkle:edSignature="oU6QbNJTDKZMvRlsYhpwLfBykosYVAStKZlzObv3sgT1SMapHHGzAprkfu4vHrWeEg3KlcS+Vz8rYCeXk9kpBA==" length="27514845" type="application/x-apple-diskimage"/>
+    </item>
+    <item>
       <title>Gelato 0.7.0</title>
       <pubDate>Tue, 10 Nov 2026 12:22:30 GMT</pubDate>
       <sparkle:version>4786</sparkle:version>
