@@ -3,123 +3,99 @@
   <channel>
     <title>Exeunt</title>
     <item>
-      <title>Exeunt 0.4.1 beta</title>
-      <pubDate>Tue, 01 Dec 2026 20:43:56 GMT</pubDate>
-      <sparkle:version>2890</sparkle:version>
-      <sparkle:shortVersionString>0.4.1 beta</sparkle:shortVersionString>
+      <title>Exeunt 1.0.0</title>
+      <pubDate>Mon, 07 Dec 2026 13:08:08 GMT</pubDate>
+      <sparkle:version>3131</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
       <sparkle:os>windows</sparkle:os>
       <exeunt:arch>amd64</exeunt:arch>
-      <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif;margin:10px 12px}h3{font-size:13px;font-weight:600;margin:14px 0 4px}p{margin:0 0 8px}ul{margin:0 0 8px;padding-left:1.2em}li{margin:2px 0}</style>
-<p>One line: who it’s for and what it brings.</p>
-<h3>What’s new</h3>
-<ul><li><strong>Clearer messages.</strong> What you read about your licence, the trial, Exeunt Director and the <code>exeuntd</code> command is now plainer, as are the Windows Eos page, uninstall steps and installer errors. (WR-01)</li>
-<li><strong>Exeunt Director warnings.</strong> The Director page and <code>exeuntd triggers</code> now tell you when another app is using Exeunt Director’s port, or when its settings or this computer’s key couldn’t be read. (CO-02ak)</li>
-<li><strong>Straight quotes.</strong> What you copy or search from <code>exeuntd</code> and its log now has straight apostrophes and quotes. (C-03)</li>
-<li><strong>Easier to read.</strong> On Windows, greyed-out buttons, checkboxes and hints are easier to read. (UI-56)</li>
-<li><strong>Unpairing on one computer.</strong> When you unpair an Exeunt Director that’s on the same computer, the question now says it’s on this computer. (UI-58)</li>
-<li><strong>The tray icon no longer disappears.</strong> On Windows, it could vanish on its own before you’d opened the Exeunt window, even though Exeunt was still running. (UI-59)</li>
-<li><strong>Program files show their version.</strong> On Windows, a program file’s Properties now show which version of Exeunt you have, on the Details tab. (UI-59)</li>
-<li><strong>Clearer Windows installer.</strong> The first and last pages of the Windows installer are now worded more plainly. (CO-03b)</li>
-<li><strong>Tidier Windows installer.</strong> If the installer asks you to quit Exeunt, a “Skipped” line no longer shows behind the message. (UI-57)</li>
-<li><strong>Clearer when an install stops.</strong> If you cancel the Windows installer, or it fails, it now says plainly that Exeunt wasn’t updated or installed. (UI-61)</li><li><strong>Install or update.</strong> The first page of the Windows installer now says whether you’re installing Exeunt or updating it. (UI-61)</li>
-<li><strong>New Exeunt Director icon.</strong> Exeunt Director has a new icon. (UI-64)</li>
-<li><strong>The full name.</strong> Buttons, messages and the key list now say “Exeunt Director” in full. (UI-66)</li>
-<li><strong>Shutting down with Eos needs your free trial or a licence.</strong> Until one’s active, Exeunt won’t shut down when Eos does, and the Eos page tells you what’s needed, with a link to the Licence page. (L-24)</li></ul>
+<h3>What Exeunt does</h3>
+<ul><li><strong>Shuts down with ETC Eos.</strong> Choose your Eos Primary and turn on “Shut down with Multiconsole Power Off”, and this computer shuts down with the consoles.</li>
+<li><strong>Shuts down from QLab, Companion or anything else.</strong> You can send the shutdown as the last cue of the night in QLab, from a button in Companion, or from anything that speaks OSC, HTTP or text.</li>
+<li><strong>Listens only to what you’ve chosen.</strong> This computer shuts down only for the Eos Primary you’ve chosen, an Exeunt Director you’ve paired at this computer, or a sender you’ve given a shutdown key. Turn a key off, and that sender is ignored.</li>
+<li><strong>Shows you it’s ready.</strong> On a Mac, the menu bar icon shows at a glance whether this computer will shut down when it’s told to. On Windows, the menu on the tray icon shows the same.</li>
+<li><strong>Turns on with Eos on Windows.</strong> A Windows computer that’s connected by cable can turn on again with an Eos Primary’s Multiconsole Power On. Turn on “Wake with Multiconsole Power On” as well as “Shut down with Multiconsole Power Off”, and try it once before a show.</li>
+<li><strong>Works with Exeunt Director.</strong> Exeunt Director is a free app for the Mac and Windows that shuts down, turns on and changes a setting on all your computers from one window. To let it change this computer, open the Director page and turn on “Let Exeunt Director change this computer’s settings”.</li>
+<li><strong>Free to try for 14 days.</strong> Everything is on, and you need no credit card or account. After the trial, each computer needs a licence, which you pay for once.</li></ul>
 <h3>Good to know</h3>
-<p>Only what a tester must act on or should know.</p>
-<p>Help and questions: support@flatfield.co</p>
+<ul><li><strong>If you’re coming from the beta.</strong> Exeunt now shuts this computer down only while your free trial or a licence is active. The Licence page shows which you have.</li>
+<li><strong>Show networks.</strong> Exeunt is for closed, trusted show networks.</li>
+<li><strong>Windows may warn you.</strong> The Windows installer is unsigned, so Windows may warn you when you open it. Exeunt Help explains what to do.</li></ul>
+<p>For help, email support@flatfield.co.</p>
 ]]></description>
-      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/v0.4.1/Exeunt-Setup-0.4.1.exe" sparkle:os="windows" sparkle:edSignature="potP7jIqx5s4DyPqhZJdHNoYoIb9Kh4bTc2pu+zAuxyP/KPVI6cQ3iU7msvPw7xcuR+mJ5Fl3BUEgQTc5OHbDQ==" length="18001232" type="application/octet-stream"/>
+      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/v1.0.0/Exeunt-Setup-1.0.0.exe" sparkle:os="windows" sparkle:edSignature="xugDvPpExC3PApkC0M6PXd1700KWIpN63oC+ix77gMoQVqyycnBdkCxWlibyQf9SXz9f5X1nj1rukpBXTUDuBQ==" length="18014011" type="application/octet-stream"/>
     </item>
     <item>
-      <title>Exeunt 0.4.1 beta</title>
-      <pubDate>Tue, 01 Dec 2026 20:43:49 GMT</pubDate>
-      <sparkle:version>2890</sparkle:version>
-      <sparkle:shortVersionString>0.4.1 beta</sparkle:shortVersionString>
+      <title>Exeunt 1.0.0</title>
+      <pubDate>Mon, 07 Dec 2026 13:08:01 GMT</pubDate>
+      <sparkle:version>3131</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
       <sparkle:os>linux</sparkle:os>
       <exeunt:arch>arm64</exeunt:arch>
-      <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif;margin:10px 12px}h3{font-size:13px;font-weight:600;margin:14px 0 4px}p{margin:0 0 8px}ul{margin:0 0 8px;padding-left:1.2em}li{margin:2px 0}</style>
-<p>One line: who it’s for and what it brings.</p>
-<h3>What’s new</h3>
-<ul><li><strong>Clearer messages.</strong> What you read about your licence, the trial, Exeunt Director and the <code>exeuntd</code> command is now plainer, as are the Windows Eos page, uninstall steps and installer errors. (WR-01)</li>
-<li><strong>Exeunt Director warnings.</strong> The Director page and <code>exeuntd triggers</code> now tell you when another app is using Exeunt Director’s port, or when its settings or this computer’s key couldn’t be read. (CO-02ak)</li>
-<li><strong>Straight quotes.</strong> What you copy or search from <code>exeuntd</code> and its log now has straight apostrophes and quotes. (C-03)</li>
-<li><strong>Easier to read.</strong> On Windows, greyed-out buttons, checkboxes and hints are easier to read. (UI-56)</li>
-<li><strong>Unpairing on one computer.</strong> When you unpair an Exeunt Director that’s on the same computer, the question now says it’s on this computer. (UI-58)</li>
-<li><strong>The tray icon no longer disappears.</strong> On Windows, it could vanish on its own before you’d opened the Exeunt window, even though Exeunt was still running. (UI-59)</li>
-<li><strong>Program files show their version.</strong> On Windows, a program file’s Properties now show which version of Exeunt you have, on the Details tab. (UI-59)</li>
-<li><strong>Clearer Windows installer.</strong> The first and last pages of the Windows installer are now worded more plainly. (CO-03b)</li>
-<li><strong>Tidier Windows installer.</strong> If the installer asks you to quit Exeunt, a “Skipped” line no longer shows behind the message. (UI-57)</li>
-<li><strong>Clearer when an install stops.</strong> If you cancel the Windows installer, or it fails, it now says plainly that Exeunt wasn’t updated or installed. (UI-61)</li><li><strong>Install or update.</strong> The first page of the Windows installer now says whether you’re installing Exeunt or updating it. (UI-61)</li>
-<li><strong>New Exeunt Director icon.</strong> Exeunt Director has a new icon. (UI-64)</li>
-<li><strong>The full name.</strong> Buttons, messages and the key list now say “Exeunt Director” in full. (UI-66)</li>
-<li><strong>Shutting down with Eos needs your free trial or a licence.</strong> Until one’s active, Exeunt won’t shut down when Eos does, and the Eos page tells you what’s needed, with a link to the Licence page. (L-24)</li></ul>
+<h3>What Exeunt does</h3>
+<ul><li><strong>Shuts down with ETC Eos.</strong> Choose your Eos Primary and turn on “Shut down with Multiconsole Power Off”, and this computer shuts down with the consoles.</li>
+<li><strong>Shuts down from QLab, Companion or anything else.</strong> You can send the shutdown as the last cue of the night in QLab, from a button in Companion, or from anything that speaks OSC, HTTP or text.</li>
+<li><strong>Listens only to what you’ve chosen.</strong> This computer shuts down only for the Eos Primary you’ve chosen, an Exeunt Director you’ve paired at this computer, or a sender you’ve given a shutdown key. Turn a key off, and that sender is ignored.</li>
+<li><strong>Shows you it’s ready.</strong> On a Mac, the menu bar icon shows at a glance whether this computer will shut down when it’s told to. On Windows, the menu on the tray icon shows the same.</li>
+<li><strong>Turns on with Eos on Windows.</strong> A Windows computer that’s connected by cable can turn on again with an Eos Primary’s Multiconsole Power On. Turn on “Wake with Multiconsole Power On” as well as “Shut down with Multiconsole Power Off”, and try it once before a show.</li>
+<li><strong>Works with Exeunt Director.</strong> Exeunt Director is a free app for the Mac and Windows that shuts down, turns on and changes a setting on all your computers from one window. To let it change this computer, open the Director page and turn on “Let Exeunt Director change this computer’s settings”.</li>
+<li><strong>Free to try for 14 days.</strong> Everything is on, and you need no credit card or account. After the trial, each computer needs a licence, which you pay for once.</li></ul>
 <h3>Good to know</h3>
-<p>Only what a tester must act on or should know.</p>
-<p>Help and questions: support@flatfield.co</p>
+<ul><li><strong>If you’re coming from the beta.</strong> Exeunt now shuts this computer down only while your free trial or a licence is active. The Licence page shows which you have.</li>
+<li><strong>Show networks.</strong> Exeunt is for closed, trusted show networks.</li>
+<li><strong>Windows may warn you.</strong> The Windows installer is unsigned, so Windows may warn you when you open it. Exeunt Help explains what to do.</li></ul>
+<p>For help, email support@flatfield.co.</p>
 ]]></description>
-      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/v0.4.1/exeunt_0.4.1_arm64.deb" sparkle:os="linux" sparkle:edSignature="39QmCcjflzrRdgcAMsgSraEYLP5POBLwld02ZsZNAEE3VuatL/rhv75/21Mv1LrvzlvtaHUYJW8rlNTFLAkVBg==" length="3261400" type="application/octet-stream"/>
+      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/v1.0.0/exeunt_1.0.0_arm64.deb" sparkle:os="linux" sparkle:edSignature="p93dgFUpnADAaP69ID0slkyvyszV9yWgR77wELJDOx+7K9jRr/AAga0A+ytyRYl2v04sE3TY4jfRsgoIVuyTCQ==" length="3261924" type="application/octet-stream"/>
     </item>
     <item>
-      <title>Exeunt 0.4.1 beta</title>
-      <pubDate>Tue, 01 Dec 2026 20:43:49 GMT</pubDate>
-      <sparkle:version>2890</sparkle:version>
-      <sparkle:shortVersionString>0.4.1 beta</sparkle:shortVersionString>
+      <title>Exeunt 1.0.0</title>
+      <pubDate>Mon, 07 Dec 2026 13:08:01 GMT</pubDate>
+      <sparkle:version>3131</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
       <sparkle:os>linux</sparkle:os>
       <exeunt:arch>amd64</exeunt:arch>
-      <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif;margin:10px 12px}h3{font-size:13px;font-weight:600;margin:14px 0 4px}p{margin:0 0 8px}ul{margin:0 0 8px;padding-left:1.2em}li{margin:2px 0}</style>
-<p>One line: who it’s for and what it brings.</p>
-<h3>What’s new</h3>
-<ul><li><strong>Clearer messages.</strong> What you read about your licence, the trial, Exeunt Director and the <code>exeuntd</code> command is now plainer, as are the Windows Eos page, uninstall steps and installer errors. (WR-01)</li>
-<li><strong>Exeunt Director warnings.</strong> The Director page and <code>exeuntd triggers</code> now tell you when another app is using Exeunt Director’s port, or when its settings or this computer’s key couldn’t be read. (CO-02ak)</li>
-<li><strong>Straight quotes.</strong> What you copy or search from <code>exeuntd</code> and its log now has straight apostrophes and quotes. (C-03)</li>
-<li><strong>Easier to read.</strong> On Windows, greyed-out buttons, checkboxes and hints are easier to read. (UI-56)</li>
-<li><strong>Unpairing on one computer.</strong> When you unpair an Exeunt Director that’s on the same computer, the question now says it’s on this computer. (UI-58)</li>
-<li><strong>The tray icon no longer disappears.</strong> On Windows, it could vanish on its own before you’d opened the Exeunt window, even though Exeunt was still running. (UI-59)</li>
-<li><strong>Program files show their version.</strong> On Windows, a program file’s Properties now show which version of Exeunt you have, on the Details tab. (UI-59)</li>
-<li><strong>Clearer Windows installer.</strong> The first and last pages of the Windows installer are now worded more plainly. (CO-03b)</li>
-<li><strong>Tidier Windows installer.</strong> If the installer asks you to quit Exeunt, a “Skipped” line no longer shows behind the message. (UI-57)</li>
-<li><strong>Clearer when an install stops.</strong> If you cancel the Windows installer, or it fails, it now says plainly that Exeunt wasn’t updated or installed. (UI-61)</li><li><strong>Install or update.</strong> The first page of the Windows installer now says whether you’re installing Exeunt or updating it. (UI-61)</li>
-<li><strong>New Exeunt Director icon.</strong> Exeunt Director has a new icon. (UI-64)</li>
-<li><strong>The full name.</strong> Buttons, messages and the key list now say “Exeunt Director” in full. (UI-66)</li>
-<li><strong>Shutting down with Eos needs your free trial or a licence.</strong> Until one’s active, Exeunt won’t shut down when Eos does, and the Eos page tells you what’s needed, with a link to the Licence page. (L-24)</li></ul>
+<h3>What Exeunt does</h3>
+<ul><li><strong>Shuts down with ETC Eos.</strong> Choose your Eos Primary and turn on “Shut down with Multiconsole Power Off”, and this computer shuts down with the consoles.</li>
+<li><strong>Shuts down from QLab, Companion or anything else.</strong> You can send the shutdown as the last cue of the night in QLab, from a button in Companion, or from anything that speaks OSC, HTTP or text.</li>
+<li><strong>Listens only to what you’ve chosen.</strong> This computer shuts down only for the Eos Primary you’ve chosen, an Exeunt Director you’ve paired at this computer, or a sender you’ve given a shutdown key. Turn a key off, and that sender is ignored.</li>
+<li><strong>Shows you it’s ready.</strong> On a Mac, the menu bar icon shows at a glance whether this computer will shut down when it’s told to. On Windows, the menu on the tray icon shows the same.</li>
+<li><strong>Turns on with Eos on Windows.</strong> A Windows computer that’s connected by cable can turn on again with an Eos Primary’s Multiconsole Power On. Turn on “Wake with Multiconsole Power On” as well as “Shut down with Multiconsole Power Off”, and try it once before a show.</li>
+<li><strong>Works with Exeunt Director.</strong> Exeunt Director is a free app for the Mac and Windows that shuts down, turns on and changes a setting on all your computers from one window. To let it change this computer, open the Director page and turn on “Let Exeunt Director change this computer’s settings”.</li>
+<li><strong>Free to try for 14 days.</strong> Everything is on, and you need no credit card or account. After the trial, each computer needs a licence, which you pay for once.</li></ul>
 <h3>Good to know</h3>
-<p>Only what a tester must act on or should know.</p>
-<p>Help and questions: support@flatfield.co</p>
+<ul><li><strong>If you’re coming from the beta.</strong> Exeunt now shuts this computer down only while your free trial or a licence is active. The Licence page shows which you have.</li>
+<li><strong>Show networks.</strong> Exeunt is for closed, trusted show networks.</li>
+<li><strong>Windows may warn you.</strong> The Windows installer is unsigned, so Windows may warn you when you open it. Exeunt Help explains what to do.</li></ul>
+<p>For help, email support@flatfield.co.</p>
 ]]></description>
-      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/v0.4.1/exeunt_0.4.1_amd64.deb" sparkle:os="linux" sparkle:edSignature="C8UJ6FkD5PkxDm5Wx77lVt9AlS05Gkm+lbmbKtHKqiqG/TG8dYkNdU5VWBkA4Isol6LCbt/67PpAgDYNp2WeDA==" length="3834960" type="application/octet-stream"/>
+      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/v1.0.0/exeunt_1.0.0_amd64.deb" sparkle:os="linux" sparkle:edSignature="C/xqKIZwrjg2VApsOty/eSH3jIkOf1FR8QyaL4v7MJA/xpVWBZ/n8+k/t7GZxS2DFyuO1jINjGb+entBGuPzAw==" length="3836124" type="application/octet-stream"/>
     </item>
     <item>
-      <title>Exeunt 0.4.1 beta</title>
-      <pubDate>Tue, 01 Dec 2026 20:43:48 GMT</pubDate>
-      <sparkle:version>2890</sparkle:version>
-      <sparkle:shortVersionString>0.4.1 beta</sparkle:shortVersionString>
+      <title>Exeunt 1.0.0</title>
+      <pubDate>Mon, 07 Dec 2026 13:08:00 GMT</pubDate>
+      <sparkle:version>3131</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
       <sparkle:os>macos</sparkle:os>
-      <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif;margin:10px 12px}h3{font-size:13px;font-weight:600;margin:14px 0 4px}p{margin:0 0 8px}ul{margin:0 0 8px;padding-left:1.2em}li{margin:2px 0}</style>
-<p>One line: who it’s for and what it brings.</p>
-<h3>What’s new</h3>
-<ul><li><strong>Clearer messages.</strong> What you read about your licence, the trial, Exeunt Director and the <code>exeuntd</code> command is now plainer, as are the Windows Eos page, uninstall steps and installer errors. (WR-01)</li>
-<li><strong>Exeunt Director warnings.</strong> The Director page and <code>exeuntd triggers</code> now tell you when another app is using Exeunt Director’s port, or when its settings or this computer’s key couldn’t be read. (CO-02ak)</li>
-<li><strong>Straight quotes.</strong> What you copy or search from <code>exeuntd</code> and its log now has straight apostrophes and quotes. (C-03)</li>
-<li><strong>Easier to read.</strong> On Windows, greyed-out buttons, checkboxes and hints are easier to read. (UI-56)</li>
-<li><strong>Unpairing on one computer.</strong> When you unpair an Exeunt Director that’s on the same computer, the question now says it’s on this computer. (UI-58)</li>
-<li><strong>The tray icon no longer disappears.</strong> On Windows, it could vanish on its own before you’d opened the Exeunt window, even though Exeunt was still running. (UI-59)</li>
-<li><strong>Program files show their version.</strong> On Windows, a program file’s Properties now show which version of Exeunt you have, on the Details tab. (UI-59)</li>
-<li><strong>Clearer Windows installer.</strong> The first and last pages of the Windows installer are now worded more plainly. (CO-03b)</li>
-<li><strong>Tidier Windows installer.</strong> If the installer asks you to quit Exeunt, a “Skipped” line no longer shows behind the message. (UI-57)</li>
-<li><strong>Clearer when an install stops.</strong> If you cancel the Windows installer, or it fails, it now says plainly that Exeunt wasn’t updated or installed. (UI-61)</li><li><strong>Install or update.</strong> The first page of the Windows installer now says whether you’re installing Exeunt or updating it. (UI-61)</li>
-<li><strong>New Exeunt Director icon.</strong> Exeunt Director has a new icon. (UI-64)</li>
-<li><strong>The full name.</strong> Buttons, messages and the key list now say “Exeunt Director” in full. (UI-66)</li>
-<li><strong>Shutting down with Eos needs your free trial or a licence.</strong> Until one’s active, Exeunt won’t shut down when Eos does, and the Eos page tells you what’s needed, with a link to the Licence page. (L-24)</li></ul>
+<h3>What Exeunt does</h3>
+<ul><li><strong>Shuts down with ETC Eos.</strong> Choose your Eos Primary and turn on “Shut down with Multiconsole Power Off”, and this computer shuts down with the consoles.</li>
+<li><strong>Shuts down from QLab, Companion or anything else.</strong> You can send the shutdown as the last cue of the night in QLab, from a button in Companion, or from anything that speaks OSC, HTTP or text.</li>
+<li><strong>Listens only to what you’ve chosen.</strong> This computer shuts down only for the Eos Primary you’ve chosen, an Exeunt Director you’ve paired at this computer, or a sender you’ve given a shutdown key. Turn a key off, and that sender is ignored.</li>
+<li><strong>Shows you it’s ready.</strong> On a Mac, the menu bar icon shows at a glance whether this computer will shut down when it’s told to. On Windows, the menu on the tray icon shows the same.</li>
+<li><strong>Turns on with Eos on Windows.</strong> A Windows computer that’s connected by cable can turn on again with an Eos Primary’s Multiconsole Power On. Turn on “Wake with Multiconsole Power On” as well as “Shut down with Multiconsole Power Off”, and try it once before a show.</li>
+<li><strong>Works with Exeunt Director.</strong> Exeunt Director is a free app for the Mac and Windows that shuts down, turns on and changes a setting on all your computers from one window. To let it change this computer, open the Director page and turn on “Let Exeunt Director change this computer’s settings”.</li>
+<li><strong>Free to try for 14 days.</strong> Everything is on, and you need no credit card or account. After the trial, each computer needs a licence, which you pay for once.</li></ul>
 <h3>Good to know</h3>
-<p>Only what a tester must act on or should know.</p>
-<p>Help and questions: support@flatfield.co</p>
+<ul><li><strong>If you’re coming from the beta.</strong> Exeunt now shuts this computer down only while your free trial or a licence is active. The Licence page shows which you have.</li>
+<li><strong>Show networks.</strong> Exeunt is for closed, trusted show networks.</li>
+<li><strong>Windows may warn you.</strong> The Windows installer is unsigned, so Windows may warn you when you open it. Exeunt Help explains what to do.</li></ul>
+<p>For help, email support@flatfield.co.</p>
 ]]></description>
-      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/v0.4.1/Exeunt-0.4.1.dmg" sparkle:os="macos" sparkle:edSignature="Puavux7vOYJeaHZzVjEc4uSGxoh0v7uOS3Og8gbUh07q+zur7Wcda6KfJAhn8uFB2tWUsYJmlxZU+67Asx1nAg==" length="20132276" type="application/x-apple-diskimage"/>
+      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/v1.0.0/Exeunt-1.0.0.dmg" sparkle:os="macos" sparkle:edSignature="dz65Dd+t0Gklf1Lgk0FKPpUDtAcFxIG1avwH92ZdN1q+GbVUAIr1bOQedIbEqwH3c743TYu3n5O1C9IZlxOrCw==" length="19867933" type="application/x-apple-diskimage"/>
     </item>
   </channel>
 </rss>
