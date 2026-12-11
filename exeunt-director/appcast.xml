@@ -3,49 +3,35 @@
   <channel>
     <title>Exeunt Director</title>
     <item>
-      <title>Exeunt Director 1.0.0</title>
-      <pubDate>Mon, 07 Dec 2026 13:18:15 GMT</pubDate>
-      <sparkle:version>3131</sparkle:version>
-      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <title>Exeunt Director 1.0.1 beta 1</title>
+      <pubDate>Fri, 11 Dec 2026 21:29:15 GMT</pubDate>
+      <sparkle:version>3175</sparkle:version>
+      <sparkle:shortVersionString>1.0.1 beta 1</sparkle:shortVersionString>
       <sparkle:os>windows</sparkle:os>
       <director:arch>amd64</director:arch>
+      <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif;margin:10px 12px}h3{font-size:13px;font-weight:600;margin:14px 0 4px}p{margin:0 0 8px}ul{margin:0 0 8px;padding-left:1.2em}li{margin:2px 0}</style>
-<h3>What Exeunt Director does</h3>
-<ul><li><strong>Keeps one list of the show’s computers.</strong> You add each computer that runs Exeunt once, pair it at that computer with a code, and sort the computers into groups.</li>
-<li><strong>Finds computers on your network.</strong> Exeunt Director can find the computers that run Exeunt on your network, or you can add one by its address.</li>
-<li><strong>Shuts down one computer, a group or all of them.</strong> If you include the computer that runs Exeunt Director, it goes last, and you have 10 seconds to choose “Keep This Computer On”.</li>
-<li><strong>Turns them on again.</strong> Exeunt Director can turn on Windows and Linux computers that are connected by cable. If one doesn’t turn on, its row says so, and you can try again.</li>
-<li><strong>Changes a setting on all of them at once.</strong> Choose the computers and change a setting, and a review shows what will change on each computer before anything is sent.</li>
-<li><strong>Costs nothing.</strong> Exeunt Director is free for the Mac and Windows, and it tells you when an update is available.</li></ul>
+<h3>What’s new</h3>
+<ul><li><strong>No “beta” on a released build.</strong> Once a beta is released to everyone, Exeunt Director stops calling it a beta. (R-42)</li><li>The gold band along the top of the window is now as bright as Exeunt’s. (UI-85)</li></ul>
 <h3>Good to know</h3>
-<ul><li><strong>Install Exeunt on each computer.</strong> Then, on Exeunt’s Director page, turn on “Let Exeunt Director change this computer’s settings”.</li>
-<li><strong>macOS asks about your local network.</strong> On a Mac, Exeunt Director explains why it needs the local network, and then macOS asks once. Choose Allow.</li>
-<li><strong>If you’ve used a test copy on this Mac.</strong> macOS will ask for your Mac’s password once, and Exeunt Director explains why first. Choose Always Allow, and macOS won’t ask again.</li></ul>
 <p>For help, email support@flatfield.co.</p>
 ]]></description>
-      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/director-v1.0.0/Exeunt-Director-Setup-1.0.0.exe" sparkle:os="windows" sparkle:edSignature="3qcPfUE4d5gosjsXEhLnNDus6Xgulg8GRyhVF8oJAt3j/TJvjVW76JUSdKPTjnBGccQRW0oTqiNqe2MRoWLhBw==" length="14224450" type="application/octet-stream"/>
+      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/director-v1.0.1-beta.1/Exeunt-Director-Setup-1.0.1.exe" sparkle:os="windows" sparkle:edSignature="4TH5UV8+Dgj9AmUAUufFT9tl6bNgOqgC4o6kpoNQdiI+rmJY3ih8a2kGHrETh/PskIu+dPdcVu/ci1QBqvKYCw==" length="14228756" type="application/octet-stream"/>
     </item>
     <item>
-      <title>Exeunt Director 1.0.0</title>
-      <pubDate>Mon, 07 Dec 2026 13:18:08 GMT</pubDate>
-      <sparkle:version>3131</sparkle:version>
-      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <title>Exeunt Director 1.0.1 beta 1</title>
+      <pubDate>Fri, 11 Dec 2026 21:29:08 GMT</pubDate>
+      <sparkle:version>3175</sparkle:version>
+      <sparkle:shortVersionString>1.0.1 beta 1</sparkle:shortVersionString>
       <sparkle:os>macos</sparkle:os>
+      <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif;margin:10px 12px}h3{font-size:13px;font-weight:600;margin:14px 0 4px}p{margin:0 0 8px}ul{margin:0 0 8px;padding-left:1.2em}li{margin:2px 0}</style>
-<h3>What Exeunt Director does</h3>
-<ul><li><strong>Keeps one list of the show’s computers.</strong> You add each computer that runs Exeunt once, pair it at that computer with a code, and sort the computers into groups.</li>
-<li><strong>Finds computers on your network.</strong> Exeunt Director can find the computers that run Exeunt on your network, or you can add one by its address.</li>
-<li><strong>Shuts down one computer, a group or all of them.</strong> If you include the computer that runs Exeunt Director, it goes last, and you have 10 seconds to choose “Keep This Computer On”.</li>
-<li><strong>Turns them on again.</strong> Exeunt Director can turn on Windows and Linux computers that are connected by cable. If one doesn’t turn on, its row says so, and you can try again.</li>
-<li><strong>Changes a setting on all of them at once.</strong> Choose the computers and change a setting, and a review shows what will change on each computer before anything is sent.</li>
-<li><strong>Costs nothing.</strong> Exeunt Director is free for the Mac and Windows, and it tells you when an update is available.</li></ul>
+<h3>What’s new</h3>
+<ul><li><strong>No “beta” on a released build.</strong> Once a beta is released to everyone, Exeunt Director stops calling it a beta. (R-42)</li><li>The gold band along the top of the window is now as bright as Exeunt’s. (UI-85)</li></ul>
 <h3>Good to know</h3>
-<ul><li><strong>Install Exeunt on each computer.</strong> Then, on Exeunt’s Director page, turn on “Let Exeunt Director change this computer’s settings”.</li>
-<li><strong>macOS asks about your local network.</strong> On a Mac, Exeunt Director explains why it needs the local network, and then macOS asks once. Choose Allow.</li>
-<li><strong>If you’ve used a test copy on this Mac.</strong> macOS will ask for your Mac’s password once, and Exeunt Director explains why first. Choose Always Allow, and macOS won’t ask again.</li></ul>
 <p>For help, email support@flatfield.co.</p>
 ]]></description>
-      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/director-v1.0.0/Exeunt-Director-1.0.0.dmg" sparkle:os="macos" sparkle:edSignature="S0wHj3euHOQ2qBemd9wbW3fsovLr55Uc0lgj5+XT9EWSyVoUNGY38uuKr4VJhoeg6WZW1baX7kOqqd2FybziCA==" length="15800539" type="application/x-apple-diskimage"/>
+      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/director-v1.0.1-beta.1/Exeunt-Director-1.0.1.dmg" sparkle:os="macos" sparkle:edSignature="Moyv+z3ghJYwFe1lC1NKKxBRtn425xez0Z2uHaFXArB0OyQ9KAHEySiHNng0hrhkPIFG+a+rkKj6Md99fU47BA==" length="15822071" type="application/x-apple-diskimage"/>
     </item>
   </channel>
 </rss>
