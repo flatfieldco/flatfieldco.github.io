@@ -3,35 +3,35 @@
   <channel>
     <title>Exeunt Director</title>
     <item>
-      <title>Exeunt Director 1.0.1 beta 1</title>
-      <pubDate>Fri, 11 Dec 2026 21:29:15 GMT</pubDate>
-      <sparkle:version>3175</sparkle:version>
-      <sparkle:shortVersionString>1.0.1 beta 1</sparkle:shortVersionString>
+      <title>Exeunt Director 1.0.1 beta 2</title>
+      <pubDate>Sun, 13 Dec 2026 11:55:21 GMT</pubDate>
+      <sparkle:version>3215</sparkle:version>
+      <sparkle:shortVersionString>1.0.1 beta 2</sparkle:shortVersionString>
       <sparkle:os>windows</sparkle:os>
       <director:arch>amd64</director:arch>
       <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif;margin:10px 12px}h3{font-size:13px;font-weight:600;margin:14px 0 4px}p{margin:0 0 8px}ul{margin:0 0 8px;padding-left:1.2em}li{margin:2px 0}</style>
 <h3>What’s new</h3>
-<ul><li><strong>No “beta” on a released build.</strong> Once a beta is released to everyone, Exeunt Director stops calling it a beta. (R-42)</li><li>The gold band along the top of the window is now as bright as Exeunt’s. (UI-85)</li></ul>
+<ul><li><strong>No “beta” on a released build.</strong> Once a beta is released to everyone, Exeunt Director stops calling it a beta. (R-42)</li><li>The gold band along the top of the window is now as bright as Exeunt’s. (UI-85)</li><li><strong>Shorter text.</strong> Exeunt Director’s windows and sheets have less explaining text under their controls, on the Mac and on Windows, and each of the three pickers in Settings shows which choice is the default. (UI-87)</li></ul>
 <h3>Good to know</h3>
 <p>For help, email support@flatfield.co.</p>
 ]]></description>
-      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/director-v1.0.1-beta.1/Exeunt-Director-Setup-1.0.1.exe" sparkle:os="windows" sparkle:edSignature="4TH5UV8+Dgj9AmUAUufFT9tl6bNgOqgC4o6kpoNQdiI+rmJY3ih8a2kGHrETh/PskIu+dPdcVu/ci1QBqvKYCw==" length="14228756" type="application/octet-stream"/>
+      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/director-v1.0.1-beta.2/Exeunt-Director-Setup-1.0.1.exe" sparkle:os="windows" sparkle:edSignature="HSK21p+LRZ5pD80jKaD1KiKYPngiTCzmChDB4ftcz0ETYAScShb4zKm1XPti4L5Z3Gd1Nw+2Av3FXZagvXjTAQ==" length="14225103" type="application/octet-stream"/>
     </item>
     <item>
-      <title>Exeunt Director 1.0.1 beta 1</title>
-      <pubDate>Fri, 11 Dec 2026 21:29:08 GMT</pubDate>
-      <sparkle:version>3175</sparkle:version>
-      <sparkle:shortVersionString>1.0.1 beta 1</sparkle:shortVersionString>
+      <title>Exeunt Director 1.0.1 beta 2</title>
+      <pubDate>Sun, 13 Dec 2026 11:55:13 GMT</pubDate>
+      <sparkle:version>3215</sparkle:version>
+      <sparkle:shortVersionString>1.0.1 beta 2</sparkle:shortVersionString>
       <sparkle:os>macos</sparkle:os>
       <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif;margin:10px 12px}h3{font-size:13px;font-weight:600;margin:14px 0 4px}p{margin:0 0 8px}ul{margin:0 0 8px;padding-left:1.2em}li{margin:2px 0}</style>
 <h3>What’s new</h3>
-<ul><li><strong>No “beta” on a released build.</strong> Once a beta is released to everyone, Exeunt Director stops calling it a beta. (R-42)</li><li>The gold band along the top of the window is now as bright as Exeunt’s. (UI-85)</li></ul>
+<ul><li><strong>No “beta” on a released build.</strong> Once a beta is released to everyone, Exeunt Director stops calling it a beta. (R-42)</li><li>The gold band along the top of the window is now as bright as Exeunt’s. (UI-85)</li><li><strong>Shorter text.</strong> Exeunt Director’s windows and sheets have less explaining text under their controls, on the Mac and on Windows, and each of the three pickers in Settings shows which choice is the default. (UI-87)</li></ul>
 <h3>Good to know</h3>
 <p>For help, email support@flatfield.co.</p>
 ]]></description>
-      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/director-v1.0.1-beta.1/Exeunt-Director-1.0.1.dmg" sparkle:os="macos" sparkle:edSignature="Moyv+z3ghJYwFe1lC1NKKxBRtn425xez0Z2uHaFXArB0OyQ9KAHEySiHNng0hrhkPIFG+a+rkKj6Md99fU47BA==" length="15822071" type="application/x-apple-diskimage"/>
+      <enclosure url="https://github.com/flatfieldco/exeunt-releases/releases/download/director-v1.0.1-beta.2/Exeunt-Director-1.0.1.dmg" sparkle:os="macos" sparkle:edSignature="nQLcuKyql7FvIoWsXHIXSTdtz+AOvI71BGBizyJZx2fA37JGM5+vjkipX7JTZcRAWjk52whiQD2YB3Wgc64cBA==" length="15818330" type="application/x-apple-diskimage"/>
     </item>
   </channel>
 </rss>
